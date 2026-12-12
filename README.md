@@ -86,26 +86,6 @@ An intelligent workplace safety and business intelligence platform combining com
 
 ---
 
-## 2. GraftGuard AI
-**Bone Marrow Graft Rejection Early Detection**
-
-An AI-driven healthcare research application designed to support early identification of potential bone marrow graft rejection through intelligent analysis.
-
-**Key Features:**
-- AI-assisted graft rejection risk assessment.
-- NLP and LLM integration.
-- Explainable AI insights.
-- What-if simulation.
-- Batch CSV screening.
-- Patient registry and timeline management.
-- Alert and monitoring workflows.
-
-**Technologies:** Python, NLP, LLMs, Machine Learning, Explainable AI.
-
-🔗 [View Repository](https://github.com/Manojadepu17/bonemarrow_graftrejectiondetection)
-
----
-
 ## 3. Digital Documentation & Identity Verification System
 **Secure Document Management Platform**
 
