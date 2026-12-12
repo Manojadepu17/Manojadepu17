@@ -293,8 +293,4 @@ Worked on AI-focused development through the VisionDesk AI workplace safety and 
 
 ---
 
-\<p align="center">
-&#x20; \<b>Building | Learning | Innovating | Growing\</b>
-&#x20; \<br/>\<br/>
-&#x20; Thanks for visiting my GitHub profile! ⭐
-\</p>
+\<p align="center">   \<b>Building | Learning | Innovating | Growing\</b>   \<br/>\<br/>   Thanks for visiting my GitHub profile! ⭐ \</p>
