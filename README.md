@@ -263,7 +263,7 @@ Worked on AI-focused development through the VisionDesk AI workplace safety and 
   <a href="https://github.com/Manojadepu17">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="https://github.com/Manojadepu17/portfolio">
+  <a href="https://manojadepu17.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Explore-success?style=for-the-badge&logo=googlechrome" alt="Portfolio" />
   </a>
 </p>
